@@ -5,4 +5,4 @@
 | Jahnedreb Tibay | jahnedbrejandagibtay-byte | Test Lead |
 | James Kiwen Cabuenas | cabuenasjameskiwen1-tech | Manual Tester |
 | Jude Palconit | judepalconit0093-create | Automation Tester |
-| Jericho Pilapil | usernamed | API & Non-Functional Tester |
+| Jericho Pilapil | echopilapil01-bit | API & Non-Functional Tester |
