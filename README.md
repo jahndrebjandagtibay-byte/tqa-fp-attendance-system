@@ -11,3 +11,6 @@
 1. Install Flask: `pip install flask`
 2. Run the app: `python app/app.py`
 3. Open `http://127.0.0.1:5000` in your browser.
+## Running Unit Tests
+Run the following command in your terminal:
+`python -m pytest tests/unit/`
